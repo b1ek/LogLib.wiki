@@ -1,5 +1,4 @@
 Welcome to the LogLib wiki!
-Main commands:
 
 ***
 
@@ -14,6 +13,5 @@ Main commands:
 * loglib.debug("Debug message") - This will write debug message to log with the syntax [time] [DEBUG]: Debug message
 
 ***
-
 
 All logs are saved in main directory with name "date-time.log"
